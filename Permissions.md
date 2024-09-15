@@ -1,5 +1,4 @@
- Month    | Savings |
+ RoleType    | Permission |
 | -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+| User  | PlayArena    |
+| Admin | AdminBoard     |
